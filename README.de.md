@@ -106,25 +106,6 @@ lässt sich ergänzen, ohne API oder Oberfläche anzufassen.
 | Hosting und Infrastruktur | [Infrastruktur](docs/de/infrastructure.md) | [infrastructure](docs/en/infrastructure.md) | [Инфраструктура](docs/ru/infrastructure.md) |
 | Entscheidungen und offene Fragen | [Entscheidungen](docs/de/decisions.md) | [decisions](docs/en/decisions.md) | [Решения](docs/ru/decisions.md) |
 
-## Entwickelt von einem Agententeam
-
-Das Repository wird von einem kleinen Team aus KI-Agenten mit einem menschlichen
-Verantwortlichen entwickelt. Jeder Agent verantwortet einen Bereich, und jede wesentliche
-Änderung durchläuft dasselbe Gate:
-**bauen → prüfen → adversariales Review → beheben → erneut prüfen**. Rollen und Regeln:
-[AGENTS.md](AGENTS.md) und [.claude/agents/](.claude/agents).
-
-```mermaid
-flowchart TD
-  H[Mensch / Owner] --> O[orchestrator]
-  O --> DQ[data-quality] & PL[planner] & BE[backend] & FE[frontend]
-  O --> RV[reviewer] & AA[adversarial-auditor]
-```
-
-Reviewer und Adversarial-Auditor haben echte Fehler gefunden (z. B. ein einzelnes weit
-entferntes Datum, das den Plan leerte, oder Duplikate, die sich nur im Datumsformat
-unterschieden); jede Korrektur kam mit einem Test.
-
 ## Prüfungen
 
 ```bash

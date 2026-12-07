@@ -105,24 +105,6 @@ ILP) можно добавить, не трогая API и интерфейс.
 | Размещение и инфраструктура | [Инфраструктура](docs/ru/infrastructure.md) | [infrastructure](docs/en/infrastructure.md) | [Infrastruktur](docs/de/infrastructure.md) |
 | Решения и открытые вопросы | [Решения](docs/ru/decisions.md) | [decisions](docs/en/decisions.md) | [Entscheidungen](docs/de/decisions.md) |
 
-## Сделано командой агентов
-
-Репозиторий разрабатывает небольшая команда ИИ-агентов с одним человеком-владельцем. У
-каждого агента своя зона, и каждое существенное изменение проходит один и тот же контроль:
-**сборка → проверка → состязательное ревью → исправление → повторная проверка**. Роли и
-правила — в [AGENTS.md](AGENTS.md) и [.claude/agents/](.claude/agents).
-
-```mermaid
-flowchart TD
-  H[Владелец] --> O[orchestrator]
-  O --> DQ[data-quality] & PL[planner] & BE[backend] & FE[frontend]
-  O --> RV[reviewer] & AA[adversarial-auditor]
-```
-
-Ревьюер и аудитор нашли настоящие ошибки (например, одна далёкая дата опустошала весь
-план, а дубликаты, отличавшиеся только форматом даты, считались конфликтом); каждое
-исправление сопровождается тестом.
-
 ## Проверки
 
 ```bash

@@ -105,24 +105,6 @@ added without touching the API or the UI.
 | Hosting and infrastructure | [infrastructure](docs/en/infrastructure.md) | [Infrastruktur](docs/de/infrastructure.md) | [Инфраструктура](docs/ru/infrastructure.md) |
 | Decisions and open questions | [decisions](docs/en/decisions.md) | [Entscheidungen](docs/de/decisions.md) | [Решения](docs/ru/decisions.md) |
 
-## Built by a team of agents
-
-The repository is developed by a small team of AI agents with one human owner. Each agent
-owns one area and every significant change passes the same gate:
-**build → verify → adversarial review → fix → re-verify**. Roles and rules are in
-[AGENTS.md](AGENTS.md) and [.claude/agents/](.claude/agents).
-
-```mermaid
-flowchart TD
-  H[Human owner] --> O[orchestrator]
-  O --> DQ[data-quality] & PL[planner] & BE[backend] & FE[frontend]
-  O --> RV[reviewer] & AA[adversarial-auditor]
-```
-
-The reviewer and the adversarial auditor found real defects (for example a single
-far-off date that emptied the plan, and duplicates that differed only in date format);
-each fix came with a test.
-
 ## Checks
 
 ```bash
