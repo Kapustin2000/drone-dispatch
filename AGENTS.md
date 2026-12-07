@@ -2,7 +2,7 @@
 
 This repository is built and maintained by a small team of AI agents with one
 human owner. The rules below apply to every agent and every runtime (Claude
-Code, Codex, …). Role definitions live in [`.claude/agents/`](.claude/agents).
+Code, Codex, …).
 
 ## Team
 
