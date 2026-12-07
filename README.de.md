@@ -12,6 +12,8 @@ Unternehmensregeln ändern** (mehr Drohnen, längeres Flugfenster, Flüge am Woc
 
 ▶ [Präsentationsfilm, 72 s](video/drone-dispatch.mp4) (Englisch), in Blender aus den echten Planungsergebnissen gerendert.
 
+Sprecherstimme: Piper-Stimme „alba“ (Datensatz © University of Edinburgh, CC BY 4.0); Musik erzeugt von `video/music.py`.
+
 ## Funktionen
 
 - **Aufträge.** Für jeden Auftrag: Versandbereitschaft, Abflug, Zustellung,

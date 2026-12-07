@@ -19,3 +19,6 @@ rm -rf video/build/frames   # scene data may have changed, so start clean
 ffmpeg -y -loglevel error -framerate 30 -i video/build/frames/f_%05d.png \
   -c:v libx264 -pix_fmt yuv420p -crf 20 -movflags +faststart video/drone-dispatch.mp4
 echo "video/drone-dispatch.mp4"
+
+# Optional voice-over: needs `pip install piper-tts` and PIPER_VOICE=/path/to/en_GB-alba-medium.onnx
+if [ -n "${PIPER_VOICE:-}" ]; then python3 video/voiceover.py; fi
