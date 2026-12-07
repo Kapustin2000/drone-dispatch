@@ -1,0 +1,724 @@
+{
+ "source": {
+  "csv": "data/sample-orders.csv",
+  "generatedAt": "2026-12-07T10:25:01.856Z"
+ },
+ "ingest": {
+  "rows": 2009,
+  "orders": 1970,
+  "repaired": 18,
+  "quarantined": 34,
+  "skipped": 5
+ },
+ "fleet": {
+  "drones": 10,
+  "capacity": 200,
+  "speedKmh": 100
+ },
+ "window": {
+  "start": "08:00",
+  "end": "18:00"
+ },
+ "factory": {
+  "postcode": "32756",
+  "city": "Detmold",
+  "lat": 51.9364,
+  "lon": 8.8791
+ },
+ "places": [
+  {
+   "postcode": "10115",
+   "city": "Berlin",
+   "lat": 52.5323,
+   "lon": 13.3846
+  },
+  {
+   "postcode": "20095",
+   "city": "Hamburg",
+   "lat": 53.5511,
+   "lon": 10.0006
+  },
+  {
+   "postcode": "28195",
+   "city": "Bremen",
+   "lat": 53.0793,
+   "lon": 8.8017
+  },
+  {
+   "postcode": "30159",
+   "city": "Hannover",
+   "lat": 52.3745,
+   "lon": 9.7386
+  },
+  {
+   "postcode": "44135",
+   "city": "Dortmund",
+   "lat": 51.5136,
+   "lon": 7.4653
+  },
+  {
+   "postcode": "50667",
+   "city": "Köln",
+   "lat": 50.9384,
+   "lon": 6.9583
+  },
+  {
+   "postcode": "60311",
+   "city": "Frankfurt am Main",
+   "lat": 50.1109,
+   "lon": 8.6821
+  },
+  {
+   "postcode": "70173",
+   "city": "Stuttgart",
+   "lat": 48.7784,
+   "lon": 9.18
+  },
+  {
+   "postcode": "80331",
+   "city": "München",
+   "lat": 48.1374,
+   "lon": 11.5755
+  },
+  {
+   "postcode": "90402",
+   "city": "Nürnberg",
+   "lat": 49.4521,
+   "lon": 11.0767
+  },
+  {
+   "postcode": "04109",
+   "city": "Leipzig",
+   "lat": 51.3397,
+   "lon": 12.3731
+  },
+  {
+   "postcode": "01067",
+   "city": "Dresden",
+   "lat": 51.0504,
+   "lon": 13.7373
+  }
+ ],
+ "day": "2026-11-09",
+ "dayTrips": [
+  {
+   "id": "baseline-2026-11-09-001",
+   "droneId": 1,
+   "date": "2026-11-09",
+   "departMin": 510,
+   "returnMin": 913,
+   "km": 638,
+   "units": 200,
+   "stops": [
+    {
+     "postcode": "10115",
+     "city": "Berlin",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 698,
+     "orderIds": [
+      39,
+      43,
+      297,
+      500,
+      1514,
+      366,
+      748,
+      1582,
+      118,
+      681
+     ],
+     "units": 196
+    },
+    {
+     "postcode": "30159",
+     "city": "Hannover",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 857,
+     "orderIds": [
+      299,
+      763
+     ],
+     "units": 4
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-002",
+   "droneId": 2,
+   "date": "2026-11-09",
+   "departMin": 510,
+   "returnMin": 983,
+   "km": 739,
+   "units": 197,
+   "stops": [
+    {
+     "postcode": "04109",
+     "city": "Leipzig",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 660,
+     "orderIds": [
+      400,
+      612,
+      664
+     ],
+     "units": 71
+    },
+    {
+     "postcode": "01067",
+     "city": "Dresden",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 730,
+     "orderIds": [
+      74,
+      311,
+      234,
+      464,
+      880,
+      929,
+      1580
+     ],
+     "units": 123
+    },
+    {
+     "postcode": "30159",
+     "city": "Hannover",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 928,
+     "orderIds": [
+      1616
+     ],
+     "units": 3
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-003",
+   "droneId": 3,
+   "date": "2026-11-09",
+   "departMin": 510,
+   "returnMin": 1077,
+   "km": 928,
+   "units": 197,
+   "stops": [
+    {
+     "postcode": "80331",
+     "city": "München",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 789,
+     "orderIds": [
+      102,
+      157,
+      656,
+      1107,
+      1143,
+      1498,
+      1579,
+      1680,
+      640
+     ],
+     "units": 197
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-004",
+   "droneId": 4,
+   "date": "2026-11-09",
+   "departMin": 510,
+   "returnMin": 942,
+   "km": 704,
+   "units": 200,
+   "stops": [
+    {
+     "postcode": "70173",
+     "city": "Stuttgart",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 721,
+     "orderIds": [
+      190,
+      257,
+      964,
+      1414,
+      1480,
+      1136,
+      1599,
+      1713,
+      1938,
+      73,
+      1591
+     ],
+     "units": 200
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-005",
+   "droneId": 5,
+   "date": "2026-11-09",
+   "departMin": 510,
+   "returnMin": 611,
+   "km": 152,
+   "units": 200,
+   "stops": [
+    {
+     "postcode": "30159",
+     "city": "Hannover",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 556,
+     "orderIds": [
+      301,
+      922,
+      1101,
+      1577,
+      1723,
+      1833,
+      105,
+      1354
+     ],
+     "units": 200
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-006",
+   "droneId": 6,
+   "date": "2026-11-09",
+   "departMin": 510,
+   "returnMin": 954,
+   "km": 707,
+   "units": 200,
+   "stops": [
+    {
+     "postcode": "60311",
+     "city": "Frankfurt am Main",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 632,
+     "orderIds": [
+      1393
+     ],
+     "units": 16
+    },
+    {
+     "postcode": "90402",
+     "city": "Nürnberg",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 754,
+     "orderIds": [
+      587,
+      1670,
+      785,
+      1422,
+      1592,
+      1822,
+      228
+     ],
+     "units": 184
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-007",
+   "droneId": 7,
+   "date": "2026-11-09",
+   "departMin": 510,
+   "returnMin": 789,
+   "km": 432,
+   "units": 200,
+   "stops": [
+    {
+     "postcode": "28195",
+     "city": "Bremen",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 586,
+     "orderIds": [
+      701,
+      1179,
+      1228,
+      1261,
+      633,
+      779,
+      927,
+      942,
+      191,
+      241,
+      293
+     ],
+     "units": 194
+    },
+    {
+     "postcode": "44135",
+     "city": "Dortmund",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 714,
+     "orderIds": [
+      902,
+      1734
+     ],
+     "units": 6
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-008",
+   "droneId": 8,
+   "date": "2026-11-09",
+   "departMin": 510,
+   "returnMin": 728,
+   "km": 347,
+   "units": 199,
+   "stops": [
+    {
+     "postcode": "50667",
+     "city": "Köln",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 614,
+     "orderIds": [
+      862,
+      1632,
+      1987,
+      145,
+      598,
+      1621,
+      1853
+     ],
+     "units": 199
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-009",
+   "droneId": 9,
+   "date": "2026-11-09",
+   "departMin": 510,
+   "returnMin": 650,
+   "km": 216,
+   "units": 198,
+   "stops": [
+    {
+     "postcode": "44135",
+     "city": "Dortmund",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 575,
+     "orderIds": [
+      935,
+      1355,
+      1468,
+      1534,
+      37,
+      346,
+      1549,
+      1771
+     ],
+     "units": 198
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-010",
+   "droneId": 10,
+   "date": "2026-11-09",
+   "departMin": 510,
+   "returnMin": 854,
+   "km": 541,
+   "units": 198,
+   "stops": [
+    {
+     "postcode": "04109",
+     "city": "Leipzig",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 660,
+     "orderIds": [
+      1292,
+      1424,
+      431,
+      609,
+      749,
+      254,
+      717
+     ],
+     "units": 190
+    },
+    {
+     "postcode": "30159",
+     "city": "Hannover",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 799,
+     "orderIds": [
+      1360
+     ],
+     "units": 8
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-011",
+   "droneId": 5,
+   "date": "2026-11-09",
+   "departMin": 641,
+   "returnMin": 895,
+   "km": 407,
+   "units": 197,
+   "stops": [
+    {
+     "postcode": "60311",
+     "city": "Frankfurt am Main",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 763,
+     "orderIds": [
+      1583,
+      1805,
+      185,
+      574,
+      911,
+      379
+     ],
+     "units": 197
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-012",
+   "droneId": 9,
+   "date": "2026-11-09",
+   "departMin": 680,
+   "returnMin": 924,
+   "km": 390,
+   "units": 200,
+   "stops": [
+    {
+     "postcode": "20095",
+     "city": "Hamburg",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 797,
+     "orderIds": [
+      1673,
+      226,
+      1251,
+      1748,
+      1828,
+      567,
+      840,
+      908
+     ],
+     "units": 200
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-013",
+   "droneId": 8,
+   "date": "2026-11-09",
+   "departMin": 758,
+   "returnMin": 859,
+   "km": 152,
+   "units": 198,
+   "stops": [
+    {
+     "postcode": "30159",
+     "city": "Hannover",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 804,
+     "orderIds": [
+      245,
+      624,
+      1483,
+      1887,
+      614,
+      1122,
+      1510
+     ],
+     "units": 198
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-014",
+   "droneId": 7,
+   "date": "2026-11-09",
+   "departMin": 819,
+   "returnMin": 1073,
+   "km": 407,
+   "units": 184,
+   "stops": [
+    {
+     "postcode": "60311",
+     "city": "Frankfurt am Main",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 941,
+     "orderIds": [
+      1053,
+      1291,
+      1327,
+      2,
+      109,
+      521,
+      550
+     ],
+     "units": 184
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-015",
+   "droneId": 10,
+   "date": "2026-11-09",
+   "departMin": 884,
+   "returnMin": 1047,
+   "km": 254,
+   "units": 191,
+   "stops": [
+    {
+     "postcode": "28195",
+     "city": "Bremen",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 960,
+     "orderIds": [
+      1240,
+      303,
+      418,
+      527,
+      925,
+      1069
+     ],
+     "units": 191
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-016",
+   "droneId": 8,
+   "date": "2026-11-09",
+   "departMin": 889,
+   "returnMin": 1029,
+   "km": 216,
+   "units": 37,
+   "stops": [
+    {
+     "postcode": "44135",
+     "city": "Dortmund",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 954,
+     "orderIds": [
+      380,
+      776,
+      1220
+     ],
+     "units": 37
+    }
+   ]
+  },
+  {
+   "id": "baseline-2026-11-09-017",
+   "droneId": 5,
+   "date": "2026-11-09",
+   "departMin": 925,
+   "returnMin": 1026,
+   "km": 152,
+   "units": 28,
+   "stops": [
+    {
+     "postcode": "30159",
+     "city": "Hannover",
+     "arriveDate": "2026-11-09",
+     "arriveMin": 971,
+     "orderIds": [
+      1794
+     ],
+     "units": 28
+    }
+   ]
+  }
+ ],
+ "dayOrders": 133,
+ "showcase": {
+  "id": "baseline-2026-11-09-002",
+  "droneId": 2,
+  "date": "2026-11-09",
+  "departMin": 510,
+  "returnMin": 983,
+  "km": 739,
+  "units": 197,
+  "stops": [
+   {
+    "postcode": "04109",
+    "city": "Leipzig",
+    "arriveDate": "2026-11-09",
+    "arriveMin": 660,
+    "orderIds": [
+     400,
+     612,
+     664
+    ],
+    "units": 71
+   },
+   {
+    "postcode": "01067",
+    "city": "Dresden",
+    "arriveDate": "2026-11-09",
+    "arriveMin": 730,
+    "orderIds": [
+     74,
+     311,
+     234,
+     464,
+     880,
+     929,
+     1580
+    ],
+    "units": 123
+   },
+   {
+    "postcode": "30159",
+    "city": "Hannover",
+    "arriveDate": "2026-11-09",
+    "arriveMin": 928,
+    "orderIds": [
+     1616
+    ],
+    "units": 3
+   }
+  ]
+ },
+ "scenarios": [
+  {
+   "label": "10 drones · 08:00–18:00",
+   "onTimeRate": 1,
+   "late": 0,
+   "avgLeadWorkingDays": 0.39,
+   "utilization": 0.6647311827956989
+  },
+  {
+   "label": "4 drones · 08:00–18:00",
+   "onTimeRate": 0.5147208121827411,
+   "late": 956,
+   "avgLeadWorkingDays": 5.43,
+   "utilization": 0.8173062015503876
+  },
+  {
+   "label": "4 drones · flying until 22:00",
+   "onTimeRate": 1,
+   "late": 0,
+   "avgLeadWorkingDays": 1.33,
+   "utilization": 0.8258387445887446
+  }
+ ],
+ "totals": {
+  "avgLeadWorkingDays": 0.39,
+  "p95LeadWorkingDays": 1,
+  "sameDayRate": 0.6426395939086295,
+  "totalOrders": 1970,
+  "planned": 1970,
+  "unplanned": 0,
+  "onTime": 1970,
+  "late": 0,
+  "onTimeRate": 1,
+  "avgDelayWorkingDays": 0,
+  "maxDelayWorkingDays": 0,
+  "trips": 293,
+  "km": 196137,
+  "flightHours": 2060.7,
+  "availableHours": 3100,
+  "utilization": 0.6647311827956989,
+  "lastDelivery": "2026-12-14"
+ }
+}
